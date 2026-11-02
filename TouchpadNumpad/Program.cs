@@ -10,6 +10,7 @@ using TouchpadNumpad;
 using TouchpadNumpad.Core;
 using TouchpadNumpad.Models;
 using TouchpadNumpad.Services;
+using TouchpadNumpad.UI;
 
 [SupportedOSPlatform("windows")]
 
@@ -143,7 +144,8 @@ class Program
 
         TrayManager.CreateTrayIcon(ToggleNumpad);
 
-        Application.Run();
+        //Application.Run();
+        Application.Run(new MainFlyout());
 
         ClickBlocker.Stop();
     }

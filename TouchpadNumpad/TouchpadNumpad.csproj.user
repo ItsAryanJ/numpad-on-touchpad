@@ -5,8 +5,23 @@
     <Compile Update="UI\CellEditorForm.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="UI\Controls\NavigationCard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UI\Controls\NumpadIllustration.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
     <Compile Update="UI\InputDialog.cs">
       <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\Layout\PageHeader.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UI\MainFlyout.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\Pages\HomePage.cs">
+      <SubType>UserControl</SubType>
     </Compile>
     <Compile Update="UI\RecordShortcutForm.cs">
       <SubType>Form</SubType>
