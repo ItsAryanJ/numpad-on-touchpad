@@ -22,6 +22,11 @@ class Program
     static bool numpadEnabled = false;
     static DateTime lastToggleTime = DateTime.MinValue;
 
+    public static void DiagLog(string message)
+    {
+        Debug.WriteLine($"[TouchpadNumpad] {DateTime.Now:HH:mm:ss} - {message}");
+    }
+
     public static void ToggleNumpad()
     {
         numpadEnabled = !numpadEnabled;
@@ -145,7 +150,7 @@ class Program
         TrayManager.CreateTrayIcon(ToggleNumpad);
 
         //Application.Run();
-        Application.Run(new MainFlyout());
+        Application.Run(new ApplicationContext());
 
         ClickBlocker.Stop();
     }
