@@ -23,6 +23,11 @@ class Program
     [DllImport("user32.dll")]
     static extern short GetAsyncKeyState(int vKey);
 
+    public static void DiagLog(string message)
+    {
+        Debug.WriteLine($"[TouchpadNumpad] {DateTime.Now:HH:mm:ss} - {message}");
+    }
+
     public static void ToggleNumpad()
     {
         numpadEnabled = !numpadEnabled;
